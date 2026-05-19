@@ -1,0 +1,34 @@
+/*
+  static/css/style.css
+  ====================
+  Additional / override styles for DeepGuard.
+  Core styles live in templates/index.html for single-file simplicity.
+  Add component overrides or theme variants here.
+*/
+
+/* ── Scrollbar ──────────────────────────────────────────────────────────── */
+::-webkit-scrollbar              { width: 6px; }
+::-webkit-scrollbar-track        { background: #06080f; }
+::-webkit-scrollbar-thumb        { background: #1e2540; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover  { background: #2e3760; }
+
+/* ── Selection ──────────────────────────────────────────────────────────── */
+::selection {
+  background: rgba(0, 229, 255, 0.2);
+  color: #e8ecf4;
+}
+
+/* ── Focus ring (accessibility) ─────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid #00e5ff;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ── Print ──────────────────────────────────────────────────────────────── */
+@media print {
+  body::before  { display: none; }
+  #upload-card  { display: none; }
+  #progress-card{ display: none; }
+  .retry-btn    { display: none; }
+}

@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Model weights (large files — keep in Drive or HuggingFace Hub)
+models/*.pth
+models/*.pt
+models/*.bin
+models/*.ckpt
+models/*.safetensors
+models/audio_model/
+
+# Uploaded videos (temp storage, auto-cleared by the app)
+uploads/
+!uploads/.gitkeep
+
+# Google Colab / Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# Logs
+*.log
+logs/
+
+# Flask
+instance/
+flask_session/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Model files
+models/*.pth
+models/**/*.safetensors
+models/**/*.pt
+
+# Virtual environment
+venv/
+
+# Generated files
+uploads/
+reports/
